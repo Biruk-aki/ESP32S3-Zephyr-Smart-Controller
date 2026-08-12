@@ -1,0 +1,19 @@
+@"
+# Zephyr Build Directory
+build/
+
+# IDE & Editor Configurations
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python cache (West tools)
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db
+"@ | Out-File -Encoding ascii .gitignore
